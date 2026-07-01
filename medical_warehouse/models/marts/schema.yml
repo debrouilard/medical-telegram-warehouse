@@ -1,0 +1,69 @@
+version: 2
+
+models:
+
+  - name: dim_channels
+
+    description: Channel Dimension
+
+    columns:
+
+      - name: channel_key
+
+        tests:
+          - unique
+          - not_null
+
+      - name: channel_name
+
+        tests:
+          - unique
+          - not_null
+
+  - name: dim_dates
+
+    description: Date Dimension
+
+    columns:
+
+      - name: date_key
+
+        tests:
+          - unique
+          - not_null
+
+  - name: fct_messages
+
+    description: Fact Table
+
+    columns:
+
+      - name: message_id
+
+        tests:
+          - unique
+          - not_null
+
+      - name: channel_key
+
+        tests:
+
+          - not_null
+
+          - relationships:
+
+              to: ref('dim_channels')
+
+              field: channel_key
+
+      - name: date_key
+
+        tests:
+
+          - not_null
+
+          - relationships:
+
+              to: ref('dim_dates')
+
+              field: date_key
