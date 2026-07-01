@@ -1,22 +1,14 @@
-# Telegram Scraping
-telethon==1.40.0
-
-# Environment Variables
-python-dotenv==1.1.1
-
-# Data Processing
-pandas==2.3.1
-
-# Database
-SQLAlchemy==2.0.41
-psycopg2-binary==2.9.10
-
-# Logging
-loguru==0.7.3
-
-# Progress Bar
-tqdm==4.67.1
-
-# dbt
-dbt-core==1.10.6
-dbt-postgres==1.9.0
+telethon
+sqlalchemy
+psycopg2-binary
+tenacity
+pandas
+opencv-python
+ultralytics
+fastapi
+uvicorn
+pydantic
+dbt-core
+dbt-postgres
+dagster
+dagster-webserver
